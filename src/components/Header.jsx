@@ -10,8 +10,17 @@ export default function Header() {
       <header className="site-header">
         <div className="mainbar">
           <div className="container nav-wrap">
-            <a className="logo" href="/" aria-label="Keyblocks Strategy Consulting home">
-              <img src="/assets/img/keyblocks-logo.webp" alt="Keyblocks Strategy Consulting" width="190" height="44" />
+            <a
+              className="logo"
+              href="/"
+              aria-label="Keyblocks Strategy Consulting home"
+            >
+              <img
+                src="/assets/img/keyblocks-logo.webp"
+                alt="Keyblocks Strategy Consulting"
+                width="190"
+                height="44"
+              />
             </a>
             <nav aria-label="Main">
               <ul className="nav">
@@ -38,8 +47,14 @@ export default function Header() {
                       <div className="mm-intro">
                         <span className="mm-kick">Strategy consulting</span>
                         <h4>Strategy that thinks ahead.</h4>
-                        <p>Six strategy practices wired into one growth plan for SMBs &amp; start-ups.</p>
-                        <a className="btn btn-dark btn-sm" href="/book-appointment?type=audit">
+                        <p>
+                          Six strategy practices wired into one growth plan for
+                          SMBs &amp; start-ups.
+                        </p>
+                        <a
+                          className="btn btn-dark btn-sm"
+                          href="/book-appointment?type=audit"
+                        >
                           Get FREE Audit
                           <span className="ic">
                             <svg
@@ -61,7 +76,7 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/strategy#business-strategy"
-                          style={{ '--i': '0' }}
+                          style={{ "--i": "0" }}
                           data-title="Business Strategy"
                           data-desc="Tailored strategic solutions to drive sustainable growth, competitiveness, with long-term success."
                         >
@@ -82,7 +97,9 @@ export default function Header() {
                           </span>
                           <span className="mm-txt">
                             <strong>Business Strategy</strong>
-                            <small>Growth plans built for long-term success</small>
+                            <small>
+                              Growth plans built for long-term success
+                            </small>
                           </span>
                           <span className="mm-arr">
                             <svg
@@ -102,7 +119,7 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/strategy#brand-strategy"
-                          style={{ '--i': '1' }}
+                          style={{ "--i": "1" }}
                           data-title="Brand Strategy"
                           data-desc="Crafting unique brand identities to boost market presence and drive growth."
                         >
@@ -143,7 +160,7 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/strategy#digital-strategy"
-                          style={{ '--i': '2' }}
+                          style={{ "--i": "2" }}
                           data-title="Digital Strategy"
                           data-desc="Leveraging digital tools to enhance online presence and drive measurable results."
                         >
@@ -184,10 +201,10 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/strategy#technical-strategy"
-                          style={{ '--i': '3' }}
+                          style={{ "--i": "3" }}
                           data-title="Technical Strategy"
                           data-desc={
-                            'Identify & optimize technical solutions to drive & support business goals with effective implementation.'
+                            "Identify & optimize technical solutions to drive & support business goals with effective implementation."
                           }
                         >
                           <span className="mi">
@@ -226,10 +243,10 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/strategy#marketing-sales-strategy"
-                          style={{ '--i': '4' }}
-                          data-title={'Marketing & Sales'}
+                          style={{ "--i": "4" }}
+                          data-title={"Marketing & Sales"}
                           data-desc={
-                            'Integrating strategies to boost sales & drive revenue through direct & digital platforms.'
+                            "Integrating strategies to boost sales & drive revenue through direct & digital platforms."
                           }
                         >
                           <span className="mi">
@@ -269,7 +286,7 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/strategy#operational-strategy"
-                          style={{ '--i': '5' }}
+                          style={{ "--i": "5" }}
                           data-title="Operational Strategy"
                           data-desc="Streamlining processes across the business to enhance efficiency and support sustainable growth."
                         >
@@ -328,11 +345,11 @@ export default function Header() {
                         </span>
                         <span className="pv-title">Business Strategy</span>
                         <span className="pv-desc">
-                          Tailored strategic solutions to drive sustainable growth, competitiveness, with long-term
-                          success.
+                          Tailored strategic solutions to drive sustainable
+                          growth, competitiveness, with long-term success.
                         </span>
                         <span className="pv-go">
-                          Explore{' '}
+                          Explore{" "}
                           <svg
                             className="i"
                             viewBox="0 0 24 24"
@@ -373,7 +390,10 @@ export default function Header() {
                       <div className="mm-intro">
                         <span className="mm-kick">What we do</span>
                         <h4>360° growth services.</h4>
-                        <p>Research, marketing, branding, tech and PR — delivered by one dedicated team.</p>
+                        <p>
+                          Research, marketing, branding, tech and PR — delivered
+                          by one dedicated team.
+                        </p>
                         <a className="btn btn-dark btn-sm" href="/services">
                           All services
                           <span className="ic">
@@ -396,17 +416,21 @@ export default function Header() {
                           <a href="/services#smm-seo-ppc">Digital Marketing</a>
                           <a href="/services#branding">Brand Designing</a>
                           <a href="/services#market-research">Audit Reports</a>
-                          <a href="/services#smm-seo-ppc">Social Media Marketing</a>
+                          <a href="/services#smm-seo-ppc">
+                            Social Media Marketing
+                          </a>
                           <a href="/services#branding">Outdoor Marketing</a>
-                          <a href="/services#website-crm">AI Apps Development</a>
+                          <a href="/services#website-crm">
+                            AI Apps Development
+                          </a>
                         </div>
                       </div>
                       <div className="mm-list">
                         <a
                           className="mm-item"
                           href="/services#market-research"
-                          style={{ '--i': '0' }}
-                          data-title={'Market Research & Audits'}
+                          style={{ "--i": "0" }}
+                          data-title={"Market Research & Audits"}
                           data-desc={
                             'Feasibility & Viability Reports, Consumer, Competitor Insights, Surveys — Sales, Marketing, Service, Ground "0" Reports.'
                           }
@@ -428,7 +452,9 @@ export default function Header() {
                           </span>
                           <span className="mm-txt">
                             <strong>Market Research &amp; Audits</strong>
-                            <small>Feasibility, viability and consumer insights</small>
+                            <small>
+                              Feasibility, viability and consumer insights
+                            </small>
                           </span>
                           <span className="mm-arr">
                             <svg
@@ -448,10 +474,10 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/services#smm-seo-ppc"
-                          style={{ '--i': '1' }}
+                          style={{ "--i": "1" }}
                           data-title="SMM, SEO, PPC"
                           data-desc={
-                            '360 degree digital marketing — Social Media, Search Engine, GMB & Performance Marketing via Meta, Google Ads.'
+                            "360 degree digital marketing — Social Media, Search Engine, GMB & Performance Marketing via Meta, Google Ads."
                           }
                         >
                           <span className="mi">
@@ -471,7 +497,9 @@ export default function Header() {
                           </span>
                           <span className="mm-txt">
                             <strong>SMM, SEO, PPC</strong>
-                            <small>360° digital marketing on Meta &amp; Google</small>
+                            <small>
+                              360° digital marketing on Meta &amp; Google
+                            </small>
                           </span>
                           <span className="mm-arr">
                             <svg
@@ -491,10 +519,10 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/services#website-crm"
-                          style={{ '--i': '2' }}
-                          data-title={'Website Dev & CRM Integration'}
+                          style={{ "--i": "2" }}
+                          data-title={"Website Dev & CRM Integration"}
                           data-desc={
-                            'Creative & high performing websites with Sales & Marketing CRM, Chat, IVR and Sales Tools integrations.'
+                            "Creative & high performing websites with Sales & Marketing CRM, Chat, IVR and Sales Tools integrations."
                           }
                         >
                           <span className="mi">
@@ -513,7 +541,9 @@ export default function Header() {
                           </span>
                           <span className="mm-txt">
                             <strong>Website Dev &amp; CRM Integration</strong>
-                            <small>High-performing sites with CRM, chat &amp; IVR</small>
+                            <small>
+                              High-performing sites with CRM, chat &amp; IVR
+                            </small>
                           </span>
                           <span className="mm-arr">
                             <svg
@@ -533,10 +563,10 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/services#branding"
-                          style={{ '--i': '3' }}
-                          data-title={'Branding & Creative Content'}
+                          style={{ "--i": "3" }}
+                          data-title={"Branding & Creative Content"}
                           data-desc={
-                            'Logo Designing, Brand Story, Digital, Social, Marketing, Sales Content & Interior / Outdoor Design Services.'
+                            "Logo Designing, Brand Story, Digital, Social, Marketing, Sales Content & Interior / Outdoor Design Services."
                           }
                         >
                           <span className="mi">
@@ -579,10 +609,10 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/services#sales-workforce"
-                          style={{ '--i': '4' }}
-                          data-title={'Marketing & Sales Workforce'}
+                          style={{ "--i": "4" }}
+                          data-title={"Marketing & Sales Workforce"}
                           data-desc={
-                            'Maximize revenue through integrated marketing, sales workforce automation & field sales support.'
+                            "Maximize revenue through integrated marketing, sales workforce automation & field sales support."
                           }
                         >
                           <span className="mi">
@@ -623,10 +653,10 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/services#media-pr"
-                          style={{ '--i': '5' }}
+                          style={{ "--i": "5" }}
                           data-title="Media PR + Investor Relations"
                           data-desc={
-                            'Business outreach through public & community PR and media interaction, plus investor relations & funding.'
+                            "Business outreach through public & community PR and media interaction, plus investor relations & funding."
                           }
                         >
                           <span className="mi">
@@ -666,8 +696,8 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/services#it-staffing"
-                          style={{ '--i': '6' }}
-                          data-title={'IT Staffing & Consulting'}
+                          style={{ "--i": "6" }}
+                          data-title={"IT Staffing & Consulting"}
                           data-desc="Build high-performing tech teams and get strategic IT consulting for digital transformation."
                         >
                           <span className="mi">
@@ -723,13 +753,16 @@ export default function Header() {
                             <path d="m21 21-4.3-4.3" />
                           </svg>
                         </span>
-                        <span className="pv-title">Market Research &amp; Audits</span>
+                        <span className="pv-title">
+                          Market Research &amp; Audits
+                        </span>
                         <span className="pv-desc">
-                          Feasibility &amp; Viability Reports, Consumer, Competitor Insights, Surveys — Sales,
-                          Marketing, Service, Ground "0" Reports.
+                          Feasibility &amp; Viability Reports, Consumer,
+                          Competitor Insights, Surveys — Sales, Marketing,
+                          Service, Ground "0" Reports.
                         </span>
                         <span className="pv-go">
-                          Explore{' '}
+                          Explore{" "}
                           <svg
                             className="i"
                             viewBox="0 0 24 24"
@@ -770,8 +803,14 @@ export default function Header() {
                       <div className="mm-intro">
                         <span className="mm-kick">Communication platforms</span>
                         <h4>Every channel, one platform.</h4>
-                        <p>SMS, RCS, WhatsApp, Voice, Email and AI chat for your customer journey.</p>
-                        <a className="btn btn-dark btn-sm" href="/book-appointment?type=demo">
+                        <p>
+                          SMS, RCS, WhatsApp, Voice, Email and AI chat for your
+                          customer journey.
+                        </p>
+                        <a
+                          className="btn btn-dark btn-sm"
+                          href="/book-appointment?type=demo"
+                        >
                           Request a demo
                           <span className="ic">
                             <svg
@@ -793,7 +832,7 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/products#messaging"
-                          style={{ '--i': '0' }}
+                          style={{ "--i": "0" }}
                           data-title="Messaging"
                           data-desc="Deliver transactional, OTP and promotional messages securely and timely to the consumer."
                         >
@@ -813,7 +852,9 @@ export default function Header() {
                           </span>
                           <span className="mm-txt">
                             <strong>Messaging</strong>
-                            <small>Transactional, OTP &amp; promotional SMS</small>
+                            <small>
+                              Transactional, OTP &amp; promotional SMS
+                            </small>
                           </span>
                           <span className="mm-arr">
                             <svg
@@ -833,7 +874,7 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/products#rcs"
-                          style={{ '--i': '1' }}
+                          style={{ "--i": "1" }}
                           data-title="RCS"
                           data-desc="Dynamic, branded rich messaging that drives up to 80% more engagement."
                         >
@@ -874,7 +915,7 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/products#whatsapp"
-                          style={{ '--i': '2' }}
+                          style={{ "--i": "2" }}
                           data-title="WhatsApp Business API"
                           data-desc="Reach more than 2 billion users with fast, reliable, encrypted and AI/ML-enabled WhatsApp Business API."
                         >
@@ -915,7 +956,7 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/products#voice"
-                          style={{ '--i': '3' }}
+                          style={{ "--i": "3" }}
                           data-title="Voice"
                           data-desc="A scalable voice experience — IVR, call routing and voice campaigns — for your consumers."
                         >
@@ -956,7 +997,7 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/products#email"
-                          style={{ '--i': '4' }}
+                          style={{ "--i": "4" }}
                           data-title="Email"
                           data-desc="Power up campaigns with the most cost-effective, high-ROI email solutions."
                         >
@@ -997,7 +1038,7 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/products#chatbot"
-                          style={{ '--i': '5' }}
+                          style={{ "--i": "5" }}
                           data-title="ChatBot"
                           data-desc="A personalised conversational AI bot that automates your offering and improves the customer journey."
                         >
@@ -1039,7 +1080,7 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/products#smsc"
-                          style={{ '--i': '6' }}
+                          style={{ "--i": "6" }}
                           data-title="SMSC"
                           data-desc="Stable and efficient message delivery with a high-performance system."
                         >
@@ -1098,10 +1139,11 @@ export default function Header() {
                         </span>
                         <span className="pv-title">Messaging</span>
                         <span className="pv-desc">
-                          Deliver transactional, OTP and promotional messages securely and timely to the consumer.
+                          Deliver transactional, OTP and promotional messages
+                          securely and timely to the consumer.
                         </span>
                         <span className="pv-go">
-                          Explore{' '}
+                          Explore{" "}
                           <svg
                             className="i"
                             viewBox="0 0 24 24"
@@ -1142,7 +1184,10 @@ export default function Header() {
                       <div className="mm-intro">
                         <span className="mm-kick">Company</span>
                         <h4>Built for SMBs &amp; start-ups.</h4>
-                        <p>Hyderabad HQ · Bengaluru · Gurugram · California. 80+ active clients.</p>
+                        <p>
+                          Hyderabad HQ · Bengaluru · Gurugram · California. 80+
+                          active clients.
+                        </p>
                         <a className="btn btn-dark btn-sm" href="/contact">
                           Contact us
                           <span className="ic">
@@ -1165,7 +1210,7 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/about"
-                          style={{ '--i': '0' }}
+                          style={{ "--i": "0" }}
                           data-title="About Keyblocks"
                           data-desc="Who we are and how we work"
                         >
@@ -1204,49 +1249,8 @@ export default function Header() {
                         </a>
                         <a
                           className="mm-item"
-                          href="/about#approach"
-                          style={{ '--i': '1' }}
-                          data-title="Our Approach"
-                          data-desc="Discover · Define · Deliver · Demonstrate"
-                        >
-                          <span className="mi">
-                            <svg
-                              className="i"
-                              viewBox="0 0 24 24"
-                              fill="none"
-                              stroke="currentColor"
-                              strokeWidth="1.8"
-                              strokeLinecap="round"
-                              strokeLinejoin="round"
-                              aria-hidden="true"
-                            >
-                              <circle cx="12" cy="12" r="10" />
-                              <path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z" />
-                            </svg>
-                          </span>
-                          <span className="mm-txt">
-                            <strong>Our Approach</strong>
-                            <small>Discover · Define · Deliver · Demonstrate</small>
-                          </span>
-                          <span className="mm-arr">
-                            <svg
-                              className="i"
-                              viewBox="0 0 24 24"
-                              fill="none"
-                              stroke="currentColor"
-                              strokeWidth="1.8"
-                              strokeLinecap="round"
-                              strokeLinejoin="round"
-                              aria-hidden="true"
-                            >
-                              <path d="M7 17 17 7M7 7h10v10" />
-                            </svg>
-                          </span>
-                        </a>
-                        <a
-                          className="mm-item"
                           href="/about#leadership"
-                          style={{ '--i': '2' }}
+                          style={{ "--i": "2" }}
                           data-title="Leadership"
                           data-desc="The people leading Keyblocks"
                         >
@@ -1288,7 +1292,7 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/results"
-                          style={{ '--i': '3' }}
+                          style={{ "--i": "3" }}
                           data-title="Results"
                           data-desc="Success stories and client outcomes"
                         >
@@ -1329,7 +1333,7 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/careers"
-                          style={{ '--i': '4' }}
+                          style={{ "--i": "4" }}
                           data-title="Careers"
                           data-desc="Join a team that grows and wins"
                         >
@@ -1370,9 +1374,9 @@ export default function Header() {
                         <a
                           className="mm-item"
                           href="/contact"
-                          style={{ '--i': '5' }}
+                          style={{ "--i": "5" }}
                           data-title="Contact Us"
-                          data-desc={'Offices in India & USA'}
+                          data-desc={"Offices in India & USA"}
                         >
                           <span className="mi">
                             <svg
@@ -1427,9 +1431,11 @@ export default function Header() {
                           </svg>
                         </span>
                         <span className="pv-title">About Keyblocks</span>
-                        <span className="pv-desc">Who we are and how we work</span>
+                        <span className="pv-desc">
+                          Who we are and how we work
+                        </span>
                         <span className="pv-go">
-                          Explore{' '}
+                          Explore{" "}
                           <svg
                             className="i"
                             viewBox="0 0 24 24"
@@ -1461,7 +1467,11 @@ export default function Header() {
               </ul>
             </nav>
             <div className="header-cta">
-              <a className="call-btn" href="tel:+919154160948" aria-label="Call us">
+              <a
+                className="call-btn"
+                href="tel:+919154160948"
+                aria-label="Call us"
+              >
                 <span className="cb-ico">
                   <svg
                     className="i"
@@ -1481,7 +1491,10 @@ export default function Header() {
                   <b>+91 91541 60948</b>
                 </span>
               </a>
-              <a className="btn btn-red btn-sm hdr-cta" href="/book-appointment">
+              <a
+                className="btn btn-red btn-sm hdr-cta"
+                href="/book-appointment"
+              >
                 Book Appointment
                 <span className="ic">
                   <svg
@@ -1498,7 +1511,11 @@ export default function Header() {
                   </svg>
                 </span>
               </a>
-              <button className="burger" aria-label="Open menu" aria-expanded="false">
+              <button
+                className="burger"
+                aria-label="Open menu"
+                aria-expanded="false"
+              >
                 <span></span>
               </button>
             </div>
@@ -1508,7 +1525,7 @@ export default function Header() {
       <div className="mobile-nav">
         <div className="m-group">
           <button type="button">
-            Strategy{' '}
+            Strategy{" "}
             <svg
               className="i"
               viewBox="0 0 24 24"
@@ -1529,14 +1546,16 @@ export default function Header() {
               <a href="/strategy#brand-strategy">Brand Strategy</a>
               <a href="/strategy#digital-strategy">Digital Strategy</a>
               <a href="/strategy#technical-strategy">Technical Strategy</a>
-              <a href="/strategy#marketing-sales-strategy">Marketing &amp; Sales</a>
+              <a href="/strategy#marketing-sales-strategy">
+                Marketing &amp; Sales
+              </a>
               <a href="/strategy#operational-strategy">Operational Strategy</a>
             </div>
           </div>
         </div>
         <div className="m-group">
           <button type="button">
-            Services{' '}
+            Services{" "}
             <svg
               className="i"
               viewBox="0 0 24 24"
@@ -1553,11 +1572,17 @@ export default function Header() {
           <div className="m-sub">
             <div>
               <a href="/services">All services</a>
-              <a href="/services#market-research">Market Research &amp; Audits</a>
+              <a href="/services#market-research">
+                Market Research &amp; Audits
+              </a>
               <a href="/services#smm-seo-ppc">SMM, SEO, PPC</a>
-              <a href="/services#website-crm">Website Dev &amp; CRM Integration</a>
+              <a href="/services#website-crm">
+                Website Dev &amp; CRM Integration
+              </a>
               <a href="/services#branding">Branding &amp; Creative Content</a>
-              <a href="/services#sales-workforce">Marketing &amp; Sales Workforce</a>
+              <a href="/services#sales-workforce">
+                Marketing &amp; Sales Workforce
+              </a>
               <a href="/services#media-pr">Media PR + Investor Relations</a>
               <a href="/services#it-staffing">IT Staffing &amp; Consulting</a>
             </div>
@@ -1565,7 +1590,7 @@ export default function Header() {
         </div>
         <div className="m-group">
           <button type="button">
-            Products{' '}
+            Products{" "}
             <svg
               className="i"
               viewBox="0 0 24 24"
@@ -1594,7 +1619,7 @@ export default function Header() {
         </div>
         <div className="m-group">
           <button type="button">
-            About{' '}
+            About{" "}
             <svg
               className="i"
               viewBox="0 0 24 24"
@@ -1611,7 +1636,6 @@ export default function Header() {
           <div className="m-sub">
             <div>
               <a href="/about">About Keyblocks</a>
-              <a href="/about#approach">Our Approach</a>
               <a href="/about#leadership">Leadership</a>
               <a href="/results">Results</a>
               <a href="/careers">Careers</a>

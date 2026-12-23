@@ -6,20 +6,56 @@ const TEAM = [
   {
     name: "Ravitheja Mungara",
     ini: "RM",
-    short: "CEO / CMO",
-    role: "CEO & Chief Marketing Officer",
+    photo: "/assets/img/team/ravitheja-mungara.webp",
+    short: "Founder & CEO",
+    role: "Founder & CEO",
     g: "linear-gradient(150deg,#ff3a40,#7a0a10)",
     teaser:
-      "15+ years in business relationship management, digital marketing, sales and business transformation.",
+      "20+ years in technology, media and telecom — from frontline operator to growth architect.",
+    headline: "From frontline operator to growth architect",
     bio: [
-      "Ravitheja Mungara brings over 15 years of experience in business relationship management, digital marketing, sales, and business transformation. His career spans leading organisations such as ValueLabs, Symbiotic Infotech, and Daily Hunt, where he played a key role in driving growth, product development, and operational efficiency.",
-      "With deep expertise in digital strategy, product launches, and client partnerships, Ravitheja leads Keyblocks with a clear strategic vision. His leadership ensures every engagement is focused on outcomes, scalability, and long-term value creation.",
+      "Ravitheja Mungara didn't start at the top; he built his way there. Across 20+ years in technology, media and telecom, he earned his stripes in high-stakes execution: optimising mobile platforms for 390M+ users at Versé Innovation, driving media strategy at NDTV Convergence, and scaling regional telecom solutions across India.",
+      "He faced the reality of modern business head-on: fragmented operations, disconnected data, and products that failed to bridge strategy and real-world revenue. That hands-on discipline became the foundation of Keyblocks.",
+      "Whether mentoring early-stage founders or engineering complex transformations for global brands, his mission stays the same: turning complex business challenges into clear, high-yield growth engines.",
     ],
-    tags: ["ValueLabs", "Symbiotic Infotech", "Daily Hunt"],
+    quote: {
+      text: "Every engagement must be built on clear vision, flawless execution and scalable long-term value.",
+      by: "Ravitheja Mungara, on how Keyblocks works",
+    },
+    stats: [
+      {
+        label: "Role",
+        value: "Founder & CEO",
+        note: "Keyblocks Strategy Consulting Services",
+      },
+      {
+        label: "Experience",
+        value: "20+ years",
+        note: "Technology, media and telecom",
+      },
+      {
+        label: "Clients",
+        value: "500+",
+        note: "Across 12+ international markets",
+      },
+      {
+        label: "Mentorship",
+        value: "100+ founders",
+        note: "Early-stage founders and tech startups",
+      },
+    ],
+    tagsLabel: "Signature strengths",
+    tags: [
+      "Cross-Industry Leadership",
+      "Venture Scaling Mentorship",
+      "Go-To-Market (GTM) Acceleration",
+      "Full-Funnel Digital Strategy",
+    ],
   },
   {
     name: "Mohan Babu Sompalle",
     ini: "MS",
+    photo: "/assets/img/team/mohan-babu-sompalle.webp",
     short: "CFO",
     role: "Chief Financial Officer",
     g: "linear-gradient(150deg,#3a3a44,#0f0f13)",
@@ -29,6 +65,7 @@ const TEAM = [
       "Mohan Babu Sompalle leads financial strategy and operational excellence at Keyblocks. With a strong foundation in software engineering and extensive experience at IBM, Microsoft, and Oracle, he brings a unique blend of technical expertise and financial leadership.",
       "A seasoned entrepreneur, Mohan has successfully founded and managed ventures such as Vaishnav Media and Celeb Media. His strategic insight helps businesses establish strong financial foundations, optimise operations, and scale with confidence.",
     ],
+    tagsLabel: "Experience",
     tags: ["IBM", "Microsoft", "Oracle", "Vaishnav Media", "Celeb Media"],
   },
 ];
@@ -105,8 +142,8 @@ export default function About() {
                   </svg>
                 </span>
               </a>
-              <a className="btn btn-light" href="#approach">
-                Our approach
+              <a className="btn btn-light" href="#leadership">
+                Meet the leadership
                 <span className="ic">
                   <svg
                     className="i"
@@ -291,131 +328,11 @@ export default function About() {
         </div>
       </section>
 
-      <section className="sec alt" id="approach">
-        <div className="container proc">
-          <div className="proc-media">
-            <div className="pm-frame">
-              <img
-                className="pm on"
-                data-step="1"
-                src={
-                  "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=75&auto=format&fit=crop"
-                }
-                alt="Team workshop with sticky notes"
-                loading="lazy"
-              />
-              <img
-                className="pm"
-                data-step="2"
-                src={
-                  "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1200&q=75&auto=format&fit=crop"
-                }
-                alt="Planning on a whiteboard"
-                loading="lazy"
-              />
-              <img
-                className="pm"
-                data-step="3"
-                src={
-                  "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=75&auto=format&fit=crop"
-                }
-                alt="Team working together on laptops"
-                loading="lazy"
-              />
-              <img
-                className="pm"
-                data-step="4"
-                src={
-                  "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=75&auto=format&fit=crop"
-                }
-                alt="Analytics dashboard"
-                loading="lazy"
-              />
-              <div className="pm-shade"></div>
-              <div className="pm-badge">
-                <span>Step</span>
-                <b id="procNum">01</b>
-                <small>of 04</small>
-              </div>
-              <div className="pm-ring">
-                <svg viewBox="0 0 36 36">
-                  <circle cx="18" cy="18" r="15.9" />
-                  <circle
-                    className="v"
-                    id="procRing"
-                    cx="18"
-                    cy="18"
-                    r="15.9"
-                  />
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div>
-            <div className="sec-head left" data-reveal>
-              <span className="kicker">
-                <em>01</em> Our approach
-              </span>
-              <h2>
-                Discover. Define. Deliver.{" "}
-                <span className="hl">Demonstrate.</span>
-              </h2>
-              <p>
-                Collaboration is at the heart of everything we do — strategic
-                thinking and hands-on implementation, working in unison.
-              </p>
-            </div>
-            <div className="steps">
-              <div className="step" data-step="1">
-                <span className="st-n">01</span>
-                <div>
-                  <h3>Discover</h3>
-                  <p>
-                    We start by understanding your market, organisation,
-                    customers and objectives.
-                  </p>
-                </div>
-              </div>
-              <div className="step" data-step="2">
-                <span className="st-n">02</span>
-                <div>
-                  <h3>Define</h3>
-                  <p>
-                    We identify what matters most and agree priorities, scope,
-                    budgets and measures with you.
-                  </p>
-                </div>
-              </div>
-              <div className="step" data-step="3">
-                <span className="st-n">03</span>
-                <div>
-                  <h3>Deliver</h3>
-                  <p>
-                    Our diverse team of experts delivers the agreed scope
-                    flawlessly, from start to finish.
-                  </p>
-                </div>
-              </div>
-              <div className="step" data-step="4">
-                <span className="st-n">04</span>
-                <div>
-                  <h3>Demonstrate</h3>
-                  <p>
-                    Honest reporting against the measures agreed at the start —
-                    and a clear plan for what's next.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section className="sec">
         <div className="container">
           <div className="sec-head" data-reveal>
             <span className="kicker">
-              <em>02</em> What we stand for
+              <em>01</em> What we stand for
             </span>
             <h2>
               Four principles <span className="hl">we work by.</span>
@@ -552,7 +469,7 @@ export default function About() {
         <div className="container">
           <div className="sec-head" data-reveal>
             <span className="kicker">
-              <em>03</em> Leadership
+              <em>02</em> Leadership
             </span>
             <h2>
               The people <span className="hl">leading Keyblocks.</span>
@@ -573,7 +490,16 @@ export default function About() {
                 onClick={() => setBio(m)}
                 aria-label={`Read ${m.name}'s bio`}
               >
-                <span className="ini">{m.ini}</span>
+                {m.photo ? (
+                  <img
+                    className="lead-ph"
+                    src={m.photo}
+                    alt={m.name}
+                    loading="lazy"
+                  />
+                ) : (
+                  <span className="ini">{m.ini}</span>
+                )}
                 <span className="role">{m.short}</span>
                 <h3>{m.name}</h3>
                 <p>{m.teaser}</p>
@@ -628,7 +554,7 @@ export default function About() {
           <div>
             <div className="sec-head left" data-reveal>
               <span className="kicker">
-                <em>04</em> Global presence
+                <em>03</em> Global presence
               </span>
               <h2>
                 Hyderabad HQ, <span className="hl">serving the world.</span>
@@ -1230,7 +1156,7 @@ export default function About() {
         <div className="container">
           <div className="sec-head" data-reveal>
             <span className="kicker">
-              <em>05</em> Beyond client work
+              <em>04</em> Beyond client work
             </span>
             <h2>
               How we <span className="hl">build Keyblocks.</span>
@@ -1369,7 +1295,7 @@ export default function About() {
         onClick={(e) => e.target === e.currentTarget && setBio(null)}
       >
         {bio && (
-          <div className="bio-card">
+          <div className={"bio-card" + (bio.photo ? " has-ph" : "")}>
             <button
               className="modal-close"
               aria-label="Close"
@@ -1377,22 +1303,52 @@ export default function About() {
             >
               ✕
             </button>
-            <div className="bio-head">
-              <span className="bio-av" style={{ background: bio.g }}>
-                {bio.ini}
-              </span>
-              <div>
-                <h3>{bio.name}</h3>
-                <span className="role">{bio.role}</span>
+            {bio.photo && (
+              <div className="bio-ph">
+                <img src={bio.photo} alt={bio.name} />
+                <div className="bio-ph-cap">
+                  <span>{bio.role}</span>
+                  <b>{bio.name}</b>
+                </div>
               </div>
-            </div>
-            {bio.bio.map((para) => (
-              <p key={para.slice(0, 20)}>{para}</p>
-            ))}
-            <div className="bio-tags">
-              {bio.tags.map((t) => (
-                <span key={t}>{t}</span>
+            )}
+            <div className="bio-body">
+              <div className="bio-head">
+                {!bio.photo && (
+                  <span className="bio-av" style={{ background: bio.g }}>
+                    {bio.ini}
+                  </span>
+                )}
+                <div>
+                  <span className="role">{bio.role}</span>
+                  <h3>{bio.headline || bio.name}</h3>
+                </div>
+              </div>
+              {bio.bio.map((para) => (
+                <p key={para.slice(0, 24)}>{para}</p>
               ))}
+              {bio.quote && (
+                <blockquote className="bio-quote">
+                  “{bio.quote.text}”<cite>— {bio.quote.by}</cite>
+                </blockquote>
+              )}
+              {bio.stats && (
+                <div className="bio-stats">
+                  {bio.stats.map((st) => (
+                    <div key={st.label}>
+                      <small>{st.label}</small>
+                      <b>{st.value}</b>
+                      <span>{st.note}</span>
+                    </div>
+                  ))}
+                </div>
+              )}
+              <small className="bio-tags-label">{bio.tagsLabel}</small>
+              <div className="bio-tags">
+                {bio.tags.map((t) => (
+                  <span key={t}>{t}</span>
+                ))}
+              </div>
             </div>
           </div>
         )}
