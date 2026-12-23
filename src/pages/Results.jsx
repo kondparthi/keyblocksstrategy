@@ -219,13 +219,7 @@ export default function Results() {
                 <p>Franchise units expansion</p>
                 <small>Udipi's Upahar · MS Kitchens</small>
               </div>
-              <div className="rs" data-reveal style={{ '--d': '160' }}>
-                <b>
-                  <span data-count="79">0</span>+
-                </b>
-                <p>New product launches</p>
-                <small>MS Kitchens · QuikHire</small>
-              </div>
+             
               <div className="rs red" data-reveal style={{ '--d': '240' }}>
                 <b>
                   ₹<span data-count="11.2">0</span>Cr
@@ -547,20 +541,7 @@ export default function Results() {
                     </div>
                   </figcaption>
                 </figure>
-                <figure className="tsl">
-                  <blockquote>
-                    As a fast-growing startup, we needed strategic direction to take us to the next level. Our dedicated
-                    Keyblocks team delivered beyond our expectations. I highly recommend Keyblocks to any company
-                    looking to gain a competitive edge.
-                  </blockquote>
-                  <figcaption>
-                    <span>QH</span>
-                    <div>
-                      <b>Quikhire.ai</b>
-                      <small>HR tech start-up</small>
-                    </div>
-                  </figcaption>
-                </figure>
+                
               </div>
               <div className="tst-nav">
                 <button className="on" aria-label="Testimonial 1">
