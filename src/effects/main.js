@@ -318,6 +318,7 @@ export default function initMain() {
           if (inp.required && !v) bad = true;
           else if (v && inp.type === 'email' && !emailRe.test(v)) bad = true;
           else if (v && inp.type === 'tel' && !phoneRe.test(v)) bad = true;
+          else if (v && inp.type === 'date' && inp.min && v < inp.min) bad = true; // no past dates
           f.classList.toggle('err', bad);
           if (bad) ok = false;
         });

@@ -1,5 +1,51 @@
 // About page — converted from the static build. Edit content directly in this JSX.
+import { useEffect, useState } from "react";
+
+// Leadership — click a card to open the full bio
+const TEAM = [
+  {
+    name: "Ravitheja Mungara",
+    ini: "RM",
+    short: "CEO / CMO",
+    role: "CEO & Chief Marketing Officer",
+    g: "linear-gradient(150deg,#ff3a40,#7a0a10)",
+    teaser:
+      "15+ years in business relationship management, digital marketing, sales and business transformation.",
+    bio: [
+      "Ravitheja Mungara brings over 15 years of experience in business relationship management, digital marketing, sales, and business transformation. His career spans leading organisations such as ValueLabs, Symbiotic Infotech, and Daily Hunt, where he played a key role in driving growth, product development, and operational efficiency.",
+      "With deep expertise in digital strategy, product launches, and client partnerships, Ravitheja leads Keyblocks with a clear strategic vision. His leadership ensures every engagement is focused on outcomes, scalability, and long-term value creation.",
+    ],
+    tags: ["ValueLabs", "Symbiotic Infotech", "Daily Hunt"],
+  },
+  {
+    name: "Mohan Babu Sompalle",
+    ini: "MS",
+    short: "CFO",
+    role: "Chief Financial Officer",
+    g: "linear-gradient(150deg,#3a3a44,#0f0f13)",
+    teaser:
+      "Leads financial strategy and operational excellence, with a background at IBM, Microsoft and Oracle.",
+    bio: [
+      "Mohan Babu Sompalle leads financial strategy and operational excellence at Keyblocks. With a strong foundation in software engineering and extensive experience at IBM, Microsoft, and Oracle, he brings a unique blend of technical expertise and financial leadership.",
+      "A seasoned entrepreneur, Mohan has successfully founded and managed ventures such as Vaishnav Media and Celeb Media. His strategic insight helps businesses establish strong financial foundations, optimise operations, and scale with confidence.",
+    ],
+    tags: ["IBM", "Microsoft", "Oracle", "Vaishnav Media", "Celeb Media"],
+  },
+];
+
 export default function About() {
+  const [bio, setBio] = useState(null);
+  useEffect(() => {
+    if (!bio) return;
+    const onKey = (e) => e.key === "Escape" && setBio(null);
+    document.addEventListener("keydown", onKey);
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
+    };
+  }, [bio]);
+
   return (
     <>
       <section className="h3-hero inner" id="hero">
@@ -26,7 +72,7 @@ export default function About() {
                 <span data-split>The strategy firm</span>
               </span>
               <span className="ln">
-                <span data-split>built to help you</span>{' '}
+                <span data-split>built to help you</span>{" "}
                 <span className="rot">
                   <b>succeed.</b>
                   <b>grow.</b>
@@ -35,11 +81,13 @@ export default function About() {
                 </span>
               </span>
             </h1>
-            <p className="h3-lead" data-reveal style={{ '--d': '350' }}>
-              Keyblocks Strategy Consulting partners with <b>small &amp; medium businesses and start-ups</b> — bringing
-              strategy, research, branding, digital marketing and technology together under one dedicated team.
+            <p className="h3-lead" data-reveal style={{ "--d": "350" }}>
+              Keyblocks Strategy Consulting partners with{" "}
+              <b>small &amp; medium businesses and start-ups</b> — bringing
+              strategy, research, branding, digital marketing and technology
+              together under one dedicated team.
             </p>
-            <div className="btn-group" data-reveal style={{ '--d': '500' }}>
+            <div className="btn-group" data-reveal style={{ "--d": "500" }}>
               <a className="btn btn-red" href="/book-appointment">
                 Speak to our team
                 <span className="ic">
@@ -75,7 +123,7 @@ export default function About() {
                 </span>
               </a>
             </div>
-            <div className="h3-proof" data-reveal style={{ '--d': '650' }}>
+            <div className="h3-proof" data-reveal style={{ "--d": "650" }}>
               <div>
                 <b></b>
                 <b data-count="80">0</b>
@@ -96,22 +144,46 @@ export default function About() {
               </div>
             </div>
           </div>
-          <div className="h3-scene" id="heroScene" aria-label="Interactive 3D blocks">
-            <div className="stage" id="heroStage" style={{ '--cx': '-1.5', '--cy': '0.5', '--cz': '0.0' }}>
-              <div className="cube" style={{ '--x': '0', '--y': '0', '--z': '0', '--i': '0' }} data-label="TEAM"></div>
+          <div
+            className="h3-scene"
+            id="heroScene"
+            aria-label="Interactive 3D blocks"
+          >
+            <div
+              className="stage"
+              id="heroStage"
+              style={{ "--cx": "-1.5", "--cy": "0.5", "--cz": "0.0" }}
+            >
+              <div
+                className="cube"
+                style={{ "--x": "0", "--y": "0", "--z": "0", "--i": "0" }}
+                data-label="TEAM"
+              ></div>
               <div
                 className="cube black"
-                style={{ '--x': '1', '--y': '0', '--z': '0', '--i': '1' }}
+                style={{ "--x": "1", "--y": "0", "--z": "0", "--i": "1" }}
                 data-label="DATA"
               ></div>
-              <div className="cube" style={{ '--x': '2', '--y': '0', '--z': '0', '--i': '2' }} data-label="BRAND"></div>
-              <div className="cube" style={{ '--x': '0', '--y': '1', '--z': '0', '--i': '3' }} data-label="PLAN"></div>
+              <div
+                className="cube"
+                style={{ "--x": "2", "--y": "0", "--z": "0", "--i": "2" }}
+                data-label="BRAND"
+              ></div>
+              <div
+                className="cube"
+                style={{ "--x": "0", "--y": "1", "--z": "0", "--i": "3" }}
+                data-label="PLAN"
+              ></div>
               <div
                 className="cube red"
-                style={{ '--x': '1', '--y': '1', '--z': '0', '--i': '4' }}
+                style={{ "--x": "1", "--y": "1", "--z": "0", "--i": "4" }}
                 data-label="GROW"
               ></div>
-              <div className="cube red" style={{ '--x': '0', '--y': '2', '--z': '0', '--i': '5' }} data-label="K"></div>
+              <div
+                className="cube red"
+                style={{ "--x": "0", "--y": "2", "--z": "0", "--i": "5" }}
+                data-label="K"
+              ></div>
             </div>
             <div className="chip3 c1">
               <span className="mi">
@@ -176,37 +248,43 @@ export default function About() {
                 <small>Combined experience</small>
               </div>
             </div>
-            <span className="hint3">Move your mouse · drag to rotate · hover a block</span>
+            <span className="hint3">
+              Move your mouse · drag to rotate · hover a block
+            </span>
           </div>
         </div>
       </section>
 
-      <section className="sec" style={{ paddingTop: '40px' }}>
+      <section className="sec" style={{ paddingTop: "40px" }}>
         <div className="container">
           <div className="mvv">
             <div className="tb red tilt" data-reveal>
               <span className="tag-t">Our mission</span>
               <h3>
-                Empower small and medium businesses &amp; start-ups to achieve their full potential through innovative
-                strategies, expert execution and an unwavering commitment to excellence.
+                Empower small and medium businesses &amp; start-ups to achieve
+                their full potential through innovative strategies, expert
+                execution and an unwavering commitment to excellence.
               </h3>
             </div>
-            <div className="tb mid tilt" data-reveal style={{ '--d': '120' }}>
+            <div className="tb mid tilt" data-reveal style={{ "--d": "120" }}>
               <span className="tag-t">Who we are</span>
               <p>
-                We believe the key to business success is staying informed and ahead of the curve. That's why we're
-                committed to giving you the tools and resources you need to achieve your business goals.
+                We believe the key to business success is staying informed and
+                ahead of the curve. That's why we're committed to giving you the
+                tools and resources you need to achieve your business goals.
               </p>
               <p>
-                With <b>40+ years of experience</b>, we bring unmatched capabilities, tools and technologies — and deep
-                experience in recognising business challenges and the people behind every engagement.
+                With <b>40+ years of experience</b>, we bring unmatched
+                capabilities, tools and technologies — and deep experience in
+                recognising business challenges and the people behind every
+                engagement.
               </p>
             </div>
-            <div className="tb dark tilt" data-reveal style={{ '--d': '240' }}>
+            <div className="tb dark tilt" data-reveal style={{ "--d": "240" }}>
               <span className="tag-t">Our vision</span>
               <h3>
-                To be the strategic growth partner SMBs and start-ups trust to deliver sustained, profitable growth — in
-                India and beyond.
+                To be the strategic growth partner SMBs and start-ups trust to
+                deliver sustained, profitable growth — in India and beyond.
               </h3>
             </div>
           </div>
@@ -220,28 +298,36 @@ export default function About() {
               <img
                 className="pm on"
                 data-step="1"
-                src={'https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=75&auto=format&fit=crop'}
+                src={
+                  "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=75&auto=format&fit=crop"
+                }
                 alt="Team workshop with sticky notes"
                 loading="lazy"
               />
               <img
                 className="pm"
                 data-step="2"
-                src={'https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1200&q=75&auto=format&fit=crop'}
+                src={
+                  "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1200&q=75&auto=format&fit=crop"
+                }
                 alt="Planning on a whiteboard"
                 loading="lazy"
               />
               <img
                 className="pm"
                 data-step="3"
-                src={'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=75&auto=format&fit=crop'}
+                src={
+                  "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=75&auto=format&fit=crop"
+                }
                 alt="Team working together on laptops"
                 loading="lazy"
               />
               <img
                 className="pm"
                 data-step="4"
-                src={'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=75&auto=format&fit=crop'}
+                src={
+                  "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=75&auto=format&fit=crop"
+                }
                 alt="Analytics dashboard"
                 loading="lazy"
               />
@@ -254,7 +340,13 @@ export default function About() {
               <div className="pm-ring">
                 <svg viewBox="0 0 36 36">
                   <circle cx="18" cy="18" r="15.9" />
-                  <circle className="v" id="procRing" cx="18" cy="18" r="15.9" />
+                  <circle
+                    className="v"
+                    id="procRing"
+                    cx="18"
+                    cy="18"
+                    r="15.9"
+                  />
                 </svg>
               </div>
             </div>
@@ -265,11 +357,12 @@ export default function About() {
                 <em>01</em> Our approach
               </span>
               <h2>
-                Discover. Define. Deliver. <span className="hl">Demonstrate.</span>
+                Discover. Define. Deliver.{" "}
+                <span className="hl">Demonstrate.</span>
               </h2>
               <p>
-                Collaboration is at the heart of everything we do — strategic thinking and hands-on implementation,
-                working in unison.
+                Collaboration is at the heart of everything we do — strategic
+                thinking and hands-on implementation, working in unison.
               </p>
             </div>
             <div className="steps">
@@ -277,28 +370,40 @@ export default function About() {
                 <span className="st-n">01</span>
                 <div>
                   <h3>Discover</h3>
-                  <p>We start by understanding your market, organisation, customers and objectives.</p>
+                  <p>
+                    We start by understanding your market, organisation,
+                    customers and objectives.
+                  </p>
                 </div>
               </div>
               <div className="step" data-step="2">
                 <span className="st-n">02</span>
                 <div>
                   <h3>Define</h3>
-                  <p>We identify what matters most and agree priorities, scope, budgets and measures with you.</p>
+                  <p>
+                    We identify what matters most and agree priorities, scope,
+                    budgets and measures with you.
+                  </p>
                 </div>
               </div>
               <div className="step" data-step="3">
                 <span className="st-n">03</span>
                 <div>
                   <h3>Deliver</h3>
-                  <p>Our diverse team of experts delivers the agreed scope flawlessly, from start to finish.</p>
+                  <p>
+                    Our diverse team of experts delivers the agreed scope
+                    flawlessly, from start to finish.
+                  </p>
                 </div>
               </div>
               <div className="step" data-step="4">
                 <span className="st-n">04</span>
                 <div>
                   <h3>Demonstrate</h3>
-                  <p>Honest reporting against the measures agreed at the start — and a clear plan for what's next.</p>
+                  <p>
+                    Honest reporting against the measures agreed at the start —
+                    and a clear plan for what's next.
+                  </p>
                 </div>
               </div>
             </div>
@@ -315,7 +420,10 @@ export default function About() {
             <h2>
               Four principles <span className="hl">we work by.</span>
             </h2>
-            <p>Every engagement is wired to the same values. Hover a principle to see the connection.</p>
+            <p>
+              Every engagement is wired to the same values. Hover a principle to
+              see the connection.
+            </p>
           </div>
           <div className="hub" id="hub">
             <svg className="hub-lines" aria-hidden="true"></svg>
@@ -339,10 +447,13 @@ export default function About() {
                 </span>
                 <div>
                   <h3>Business first</h3>
-                  <p>We focus on outcomes that matter to your organisation, not activity for its own sake.</p>
+                  <p>
+                    We focus on outcomes that matter to your organisation, not
+                    activity for its own sake.
+                  </p>
                 </div>
               </div>
-              <div className="sbox" data-reveal="left" style={{ '--d': '120' }}>
+              <div className="sbox" data-reveal="left" style={{ "--d": "120" }}>
                 <span className="sb-ico">
                   <svg
                     className="i"
@@ -360,7 +471,9 @@ export default function About() {
                 </span>
                 <div>
                   <h3>Full transparency</h3>
-                  <p>Clear scope, honest reporting and straight answers — always.</p>
+                  <p>
+                    Clear scope, honest reporting and straight answers — always.
+                  </p>
                 </div>
               </div>
             </div>
@@ -397,10 +510,17 @@ export default function About() {
                 </span>
                 <div>
                   <h3>True partnership</h3>
-                  <p>We work as an extension of your team, built on trust and mutual respect.</p>
+                  <p>
+                    We work as an extension of your team, built on trust and
+                    mutual respect.
+                  </p>
                 </div>
               </div>
-              <div className="sbox" data-reveal="right" style={{ '--d': '120' }}>
+              <div
+                className="sbox"
+                data-reveal="right"
+                style={{ "--d": "120" }}
+              >
                 <span className="sb-ico">
                   <svg
                     className="i"
@@ -417,7 +537,10 @@ export default function About() {
                 </span>
                 <div>
                   <h3>Every business is unique</h3>
-                  <p>Tailored strategies for your specific needs — never a one-size-fits-all template.</p>
+                  <p>
+                    Tailored strategies for your specific needs — never a
+                    one-size-fits-all template.
+                  </p>
                 </div>
               </div>
             </div>
@@ -434,33 +557,44 @@ export default function About() {
             <h2>
               The people <span className="hl">leading Keyblocks.</span>
             </h2>
-            <p>A team of experienced strategists passionate about helping businesses succeed.</p>
+            <p>
+              A team of experienced strategists passionate about helping
+              businesses succeed.
+            </p>
           </div>
           <div className="g3x">
-            <div className="lead3 tilt" style={{ '--g': 'linear-gradient(150deg,#ff3a40,#7a0a10)' }} data-reveal>
-              <span className="ini">RM</span>
-              <span className="role">CEO / CMO</span>
-              <h3>Raviteja Mungara</h3>
-              <p>
-                Leads strategy, marketing and client growth — relentless about helping clients surpass competitors and
-                grow sales.
-              </p>
-            </div>
-            <div
-              className="lead3 tilt"
-              style={{ '--g': 'linear-gradient(150deg,#3a3a44,#0f0f13)', '--d': '120' }}
+            {TEAM.map((m, i) => (
+              <button
+                type="button"
+                key={m.name}
+                className="lead3 tilt"
+                style={{ "--g": m.g, "--d": String(i * 120) }}
+                data-reveal
+                onClick={() => setBio(m)}
+                aria-label={`Read ${m.name}'s bio`}
+              >
+                <span className="ini">{m.ini}</span>
+                <span className="role">{m.short}</span>
+                <h3>{m.name}</h3>
+                <p>{m.teaser}</p>
+                <span className="bio-link">
+                  Read bio <span aria-hidden="true">+</span>
+                </span>
+              </button>
+            ))}
+            <a
+              href="/careers"
+              className="tb dark tilt"
               data-reveal
+              style={{ "--d": "240" }}
             >
-              <span className="ini">MS</span>
-              <span className="role">CFO</span>
-              <h3>Mohan Babu Sompally</h3>
-              <p>Leads finance, commercial governance and investor relations support for Keyblocks and its clients.</p>
-            </div>
-            <a href="/careers" className="tb dark tilt" data-reveal style={{ '--d': '240' }}>
               <span className="tag-t">Join us</span>
               <span className="big-n">11</span>
               <h3>We're growing our team</h3>
-              <p>Open roles across client services, marketing, creative, technology and sales.</p>
+              <p>
+                Open roles across client services, marketing, creative,
+                technology and sales.
+              </p>
               <span className="link-arrow">
                 See open positions
                 <span className="ic">
@@ -487,7 +621,7 @@ export default function About() {
         <div className="container res-grid">
           <div className="globe-box" data-reveal="zoom">
             <canvas id="lightGlobe" aria-label="Interactive globe"></canvas>
-            <span className="hint3" style={{ bottom: '4px' }}>
+            <span className="hint3" style={{ bottom: "4px" }}>
               Drag to spin
             </span>
           </div>
@@ -521,10 +655,11 @@ export default function About() {
                 <span className="flag">Headquarters</span>
                 <h4>Hyderabad, India</h4>
                 <p>
-                  First Floor, Usha Sri Square, Plot No. 58, Road No. 1, Cyberhills Colony, Gachibowli, Hyderabad 500081
+                  First Floor, Usha Sri Square, Plot No. 58, Road No. 1,
+                  Cyberhills Colony, Gachibowli, Hyderabad 500081
                 </p>
               </div>
-              <div className="off" data-reveal style={{ '--d': '80' }}>
+              <div className="off" data-reveal style={{ "--d": "80" }}>
                 <span className="pin">
                   <svg
                     className="i"
@@ -542,9 +677,12 @@ export default function About() {
                 </span>
                 <span className="flag">India</span>
                 <h4>Bengaluru</h4>
-                <p>3rd Floor, Obeya Gusto, 5th Main Rd, Sector 6, HSR Layout, Bengaluru 560102</p>
+                <p>
+                  3rd Floor, Obeya Gusto, 5th Main Rd, Sector 6, HSR Layout,
+                  Bengaluru 560102
+                </p>
               </div>
-              <div className="off" data-reveal style={{ '--d': '160' }}>
+              <div className="off" data-reveal style={{ "--d": "160" }}>
                 <span className="pin">
                   <svg
                     className="i"
@@ -562,9 +700,12 @@ export default function About() {
                 </span>
                 <span className="flag">India</span>
                 <h4>Delhi NCR</h4>
-                <p>90B, Delhi – Jaipur Expy, Udyog Vihar, Sector 18, Gurugram 122008</p>
+                <p>
+                  90B, Delhi – Jaipur Expy, Udyog Vihar, Sector 18, Gurugram
+                  122008
+                </p>
               </div>
-              <div className="off" data-reveal style={{ '--d': '240' }}>
+              <div className="off" data-reveal style={{ "--d": "240" }}>
                 <span className="pin">
                   <svg
                     className="i"
@@ -582,7 +723,9 @@ export default function About() {
                 </span>
                 <span className="flag">USA</span>
                 <h4>California</h4>
-                <p>6060 Sunrise Vista Dr, Suite #3500, Citrus Heights, CA 95610</p>
+                <p>
+                  6060 Sunrise Vista Dr, Suite #3500, Citrus Heights, CA 95610
+                </p>
               </div>
             </div>
           </div>
@@ -1097,7 +1240,9 @@ export default function About() {
             <article className="tc tilt" data-reveal>
               <div className="tc-img">
                 <img
-                  src={'https://images.unsplash.com/photo-1556761175-b413da4baf72?w=900&q=75&auto=format&fit=crop'}
+                  src={
+                    "https://images.unsplash.com/photo-1556761175-b413da4baf72?w=900&q=75&auto=format&fit=crop"
+                  }
                   alt=""
                   loading="lazy"
                 />
@@ -1106,13 +1251,18 @@ export default function About() {
               <div className="tc-body">
                 <span className="tag-t">How we work</span>
                 <h3>One diverse team</h3>
-                <p>Experts in strategy, creative, media and tech working in unison on every project.</p>
+                <p>
+                  Experts in strategy, creative, media and tech working in
+                  unison on every project.
+                </p>
               </div>
             </article>
-            <article className="tc tilt" data-reveal style={{ '--d': '100' }}>
+            <article className="tc tilt" data-reveal style={{ "--d": "100" }}>
               <div className="tc-img">
                 <img
-                  src={'https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=900&q=75&auto=format&fit=crop'}
+                  src={
+                    "https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=900&q=75&auto=format&fit=crop"
+                  }
                   alt=""
                   loading="lazy"
                 />
@@ -1121,13 +1271,18 @@ export default function About() {
               <div className="tc-body">
                 <span className="tag-t">Collaborations</span>
                 <h3>Partners who multiply impact</h3>
-                <p>Industry leaders, innovative start-ups and forward-thinking organisations.</p>
+                <p>
+                  Industry leaders, innovative start-ups and forward-thinking
+                  organisations.
+                </p>
               </div>
             </article>
-            <article className="tc tilt" data-reveal style={{ '--d': '200' }}>
+            <article className="tc tilt" data-reveal style={{ "--d": "200" }}>
               <div className="tc-img">
                 <img
-                  src={'https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=900&q=75&auto=format&fit=crop'}
+                  src={
+                    "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=900&q=75&auto=format&fit=crop"
+                  }
                   alt=""
                   loading="lazy"
                 />
@@ -1136,13 +1291,16 @@ export default function About() {
               <div className="tc-body">
                 <span className="tag-t">Resources</span>
                 <h3>Insights &amp; case studies</h3>
-                <p>Webinars, guides and real-world examples to help founders stay ahead.</p>
+                <p>
+                  Webinars, guides and real-world examples to help founders stay
+                  ahead.
+                </p>
               </div>
             </article>
           </div>
         </div>
       </section>
-      <section className="sec" id="cta" style={{ paddingTop: '20px' }}>
+      <section className="sec" id="cta" style={{ paddingTop: "20px" }}>
         <div className="container">
           <div className="cta3 spot" data-reveal="zoom">
             <canvas id="ctaWaves" aria-hidden="true"></canvas>
@@ -1158,8 +1316,11 @@ export default function About() {
             <h2>
               Let's discuss <span className="hl">what you're planning.</span>
             </h2>
-            <p>Tell us about your organisation and objectives — we'll show you exactly what we'd do in your shoes.</p>
-            <div className="btn-group" style={{ justifyContent: 'center' }}>
+            <p>
+              Tell us about your organisation and objectives — we'll show you
+              exactly what we'd do in your shoes.
+            </p>
+            <div className="btn-group" style={{ justifyContent: "center" }}>
               <a className="btn btn-red" href="/book-appointment">
                 Speak to our team
                 <span className="ic">
@@ -1200,6 +1361,42 @@ export default function About() {
       </section>
       <div className="cursor-dot" aria-hidden="true"></div>
       <div className="cursor-ring" aria-hidden="true"></div>
+      <div
+        className={"modal bio-modal" + (bio ? " open" : "")}
+        role="dialog"
+        aria-modal="true"
+        aria-label={bio ? bio.name : "Bio"}
+        onClick={(e) => e.target === e.currentTarget && setBio(null)}
+      >
+        {bio && (
+          <div className="bio-card">
+            <button
+              className="modal-close"
+              aria-label="Close"
+              onClick={() => setBio(null)}
+            >
+              ✕
+            </button>
+            <div className="bio-head">
+              <span className="bio-av" style={{ background: bio.g }}>
+                {bio.ini}
+              </span>
+              <div>
+                <h3>{bio.name}</h3>
+                <span className="role">{bio.role}</span>
+              </div>
+            </div>
+            {bio.bio.map((para) => (
+              <p key={para.slice(0, 20)}>{para}</p>
+            ))}
+            <div className="bio-tags">
+              {bio.tags.map((t) => (
+                <span key={t}>{t}</span>
+              ))}
+            </div>
+          </div>
+        )}
+      </div>
     </>
   );
 }

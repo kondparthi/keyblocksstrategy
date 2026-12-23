@@ -42,6 +42,16 @@ export const SEO = {
       'Careers for people who want to grow and win. Explore open positions at Keyblocks Strategy Consulting.',
     slug: 'careers',
   },
+  '/terms-and-conditions': {
+    title: 'Terms & Conditions | Keyblocks Strategy Consulting',
+    description: 'Terms & Conditions for keyblocksstrategy.com — coming soon.',
+    slug: 'legal',
+  },
+  '/privacy-policy': {
+    title: 'Privacy Policy | Keyblocks Strategy Consulting',
+    description: 'Privacy Policy for keyblocksstrategy.com — coming soon.',
+    slug: 'legal',
+  },
   '/contact': {
     title: 'Contact Keyblocks | Hyderabad, Bengaluru, Gurugram, California',
     description:

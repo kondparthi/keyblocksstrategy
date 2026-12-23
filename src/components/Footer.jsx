@@ -6,14 +6,26 @@ export default function Footer() {
         <div className="container">
           <div className="footer-grid">
             <div className="f-brand">
-              <img src="/assets/img/keyblocks-logo.webp" alt="Keyblocks Strategy Consulting" width="190" height="44" />
+              <img
+                src="/assets/img/keyblocks-logo.webp"
+                alt="Keyblocks Strategy Consulting"
+                width="190"
+                height="44"
+              />
               <p>
-                A powerful strategic team for SMBs &amp; start-ups — strategy, research, digital marketing and
-                technology under one roof.
+                A powerful strategic team for SMBs &amp; start-ups — strategy,
+                research, digital marketing and technology under one roof.
               </p>
-              <div className="f-steps">Audit · Plan · Execute · Monitor · Grow</div>
+              <div className="f-steps">
+                Audit · Plan · Execute · Monitor · Grow
+              </div>
               <div className="socials">
-                <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+                <a
+                  href="https://www.facebook.com/keyblocksstrategy/"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Facebook"
+                >
                   <svg
                     className="i"
                     viewBox="0 0 24 24"
@@ -27,7 +39,12 @@ export default function Footer() {
                     <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
                   </svg>
                 </a>
-                <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">
+                <a
+                  href="https://www.instagram.com/keyblocksstrategy/"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Instagram"
+                >
                   <svg
                     className="i"
                     viewBox="0 0 24 24"
@@ -42,7 +59,12 @@ export default function Footer() {
                     <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01" />
                   </svg>
                 </a>
-                <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <a
+                  href="https://in.linkedin.com/company/kbscpl"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="LinkedIn"
+                >
                   <svg
                     className="i"
                     viewBox="0 0 24 24"
@@ -57,7 +79,12 @@ export default function Footer() {
                     <circle cx="4" cy="4" r="2" />
                   </svg>
                 </a>
-                <a href="https://www.youtube.com/" target="_blank" rel="noopener" aria-label="YouTube">
+                <a
+                  href="https://www.youtube.com/@keyblockstrategy"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="YouTube"
+                >
                   <svg
                     className="i"
                     viewBox="0 0 24 24"
@@ -72,7 +99,12 @@ export default function Footer() {
                     <path d="m10 15 5-3-5-3z" />
                   </svg>
                 </a>
-                <a href="https://x.com/" target="_blank" rel="noopener" aria-label="X">
+                <a
+                  href="https://x.com/KeyblocksS"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="X"
+                >
                   <svg
                     className="i"
                     viewBox="0 0 24 24"
@@ -104,10 +136,14 @@ export default function Footer() {
                   <a href="/strategy#technical-strategy">Technical Strategy</a>
                 </li>
                 <li>
-                  <a href="/strategy#marketing-sales-strategy">Marketing &amp; Sales</a>
+                  <a href="/strategy#marketing-sales-strategy">
+                    Marketing &amp; Sales
+                  </a>
                 </li>
                 <li>
-                  <a href="/strategy#operational-strategy">Operational Strategy</a>
+                  <a href="/strategy#operational-strategy">
+                    Operational Strategy
+                  </a>
                 </li>
               </ul>
             </div>
@@ -115,25 +151,25 @@ export default function Footer() {
               <h5>Services</h5>
               <ul>
                 <li>
-                  <a href="/services#market-research">Market Research &amp; Audits</a>
+                  <a href="/services#market-research">Research &amp; Audits</a>
                 </li>
                 <li>
                   <a href="/services#smm-seo-ppc">SMM, SEO, PPC</a>
                 </li>
                 <li>
-                  <a href="/services#website-crm">Website Dev &amp; CRM Integration</a>
+                  <a href="/services#website-crm">Website &amp; CRM</a>
                 </li>
                 <li>
-                  <a href="/services#branding">Branding &amp; Creative Content</a>
+                  <a href="/services#branding">Branding &amp; Content</a>
                 </li>
                 <li>
-                  <a href="/services#sales-workforce">Marketing &amp; Sales Workforce</a>
+                  <a href="/services#sales-workforce">Sales Workforce</a>
                 </li>
                 <li>
-                  <a href="/services#media-pr">Media PR + Investor Relations</a>
+                  <a href="/services#media-pr">Media PR &amp; IR</a>
                 </li>
                 <li>
-                  <a href="/services#it-staffing">IT Staffing &amp; Consulting</a>
+                  <a href="/services#it-staffing">IT Staffing</a>
                 </li>
               </ul>
             </div>
@@ -141,7 +177,7 @@ export default function Footer() {
               <h5>Company</h5>
               <ul>
                 <li>
-                  <a href="/about">About Keyblocks</a>
+                  <a href="/about">About Us</a>
                 </li>
                 <li>
                   <a href="/products">Products</a>
@@ -160,7 +196,7 @@ export default function Footer() {
                 </li>
               </ul>
             </div>
-            <div>
+            <div className="f-contact-col">
               <h5>Our Offices</h5>
               <ul className="f-contact">
                 <li>
@@ -178,7 +214,7 @@ export default function Footer() {
                     <circle cx="12" cy="10" r="3" />
                   </svg>
                   <span>
-                    <b style={{ color: 'var(--ink)' }}>Hyderabad (HQ)</b>
+                    <b style={{ color: "var(--ink)" }}>Hyderabad (HQ)</b>
                     <br />
                     Gachibowli, Hyderabad – 500081
                   </span>
@@ -198,7 +234,7 @@ export default function Footer() {
                     <circle cx="12" cy="10" r="3" />
                   </svg>
                   <span>
-                    <b style={{ color: 'var(--ink)' }}>California, USA</b>
+                    <b style={{ color: "var(--ink)" }}>California, USA</b>
                     <br />
                     Citrus Heights, CA 95610
                   </span>
@@ -247,7 +283,9 @@ export default function Footer() {
                     <rect x="2" y="4" width="20" height="16" rx="2" />
                     <path d="m22 7-10 6L2 7" />
                   </svg>
-                  <a href="mailto:info@keyblocksstrategy.com">info@keyblocksstrategy.com</a>
+                  <a href="mailto:info@keyblocksstrategy.com">
+                    info@keyblocksstrategy.com
+                  </a>
                 </li>
               </ul>
             </div>
@@ -267,7 +305,7 @@ export default function Footer() {
                 <i>G</i> Google Partner
               </span>
             </div>
-            <form className="newsletter" action="/form-handler.php" method="post">
+            <form className="newsletter" action="/api/form" method="post">
               <input type="hidden" name="form_type" defaultValue="Newsletter" />
               <input
                 type="email"
@@ -283,11 +321,12 @@ export default function Footer() {
           </div>
           <div className="footer-bottom">
             <span>
-              © <span data-year>2026</span> Keyblocks Strategy Consulting Pvt Ltd. All rights reserved.
+              © <span data-year>2026</span> Keyblocks Strategy Consulting Pvt
+              Ltd. All rights reserved.
             </span>
             <span>
-              <a href="https://keyblocksstrategy.com/terms-and-conditions.php">Terms &amp; Conditions</a> ·{' '}
-              <a href="https://keyblocksstrategy.com/privacy-policy.php">Privacy Policy</a>
+              <a href="/terms-and-conditions">Terms &amp; Conditions</a> ·{" "}
+              <a href="/privacy-policy">Privacy Policy</a>
             </span>
           </div>
         </div>
