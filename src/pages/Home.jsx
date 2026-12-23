@@ -13,7 +13,6 @@ export default function Home() {
         <a href="#services" data-label="Services"></a>
         <a href="#trending" data-label="Trending"></a>
         <a href="#results" data-label="Results"></a>
-        <a href="#process" data-label="Process"></a>
         <a href="#clients" data-label="Clients"></a>
         <a href="#cta" data-label="Start"></a>
       </nav>
@@ -83,18 +82,14 @@ export default function Home() {
             </div>
             <div className="h3-proof" data-reveal style={{ '--d': '650' }}>
               <div>
-                <b data-count="80">0</b>
+                <b data-count="500">0</b>
                 <b>+</b>
-                <small>Active clients</small>
+                <small>Clients</small>
               </div>
               <div>
-                <b data-count="1002">0</b>
-                <b>%</b>
-                <small>Footprint growth</small>
-              </div>
-              <div>
-                <b>4</b>
-                <small>Countries served</small>
+                <b data-count="100">0</b>
+                <b>+</b>
+                <small>Team</small>
               </div>
             </div>
           </div>
@@ -197,527 +192,105 @@ export default function Home() {
         </div>
       </section>
 
-      <div className="conveyor" aria-label="Our highlights">
+      <div className="conveyor logos" aria-label="Our clients">
         <div className="cv-label">
-          <span className="live"></span> Our highlights
+          <span className="live"></span> Trusted by 500+ clients
         </div>
         <div className="cv-stage">
           <div className="cv-row">
             <div className="cv-track">
-              <a className="hc red" href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="m3 11 18-5v12L3 14v-3z" />
-                    <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Digital Marketing</b>
-                  <small>SEO · Google · Meta Ads</small>
-                </span>
-              </a>
-              <a className="hc " href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <circle cx="13.5" cy="6.5" r="1" />
-                    <circle cx="17.5" cy="10.5" r="1" />
-                    <circle cx="8.5" cy="7.5" r="1" />
-                    <circle cx="6.5" cy="12.5" r="1" />
-                    <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.93 0 1.65-.75 1.65-1.69 0-.44-.18-.84-.44-1.13-.29-.29-.44-.65-.44-1.13a1.64 1.64 0 0 1 1.67-1.67h2c3.05 0 5.55-2.5 5.55-5.55C21.97 6.01 17.46 2 12 2z" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Brand Designing</b>
-                  <small>Logo · Identity · Story</small>
-                </span>
-              </a>
-              <a className="hc dark" href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                    <path d="M14 2v6h6M9 15l2 2 4-4" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Audit Reports</b>
-                  <small>Digital · SEO · Market</small>
-                </span>
-              </a>
-              <a className="hc " href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <rect x="2" y="2" width="20" height="20" rx="5" />
-                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Social Media Marketing</b>
-                  <small>Reels · Content · Paid</small>
-                </span>
-              </a>
-              <a className="hc red" href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                    <circle cx="12" cy="10" r="3" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Outdoor Marketing</b>
-                  <small>Hoardings · Signage · OOH</small>
-                </span>
-              </a>
-              <a className="hc dark" href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M12 8V4H8" />
-                    <rect x="4" y="8" width="16" height="12" rx="2" />
-                    <path d="M2 14h2M20 14h2M15 13v2M9 13v2" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Website Development &amp; CRM</b>
-                  <small>Sites · CRM · Integrations</small>
-                </span>
-              </a>
-              <a className="hc red" href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="m3 11 18-5v12L3 14v-3z" />
-                    <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Digital Marketing</b>
-                  <small>SEO · Google · Meta Ads</small>
-                </span>
-              </a>
-              <a className="hc " href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <circle cx="13.5" cy="6.5" r="1" />
-                    <circle cx="17.5" cy="10.5" r="1" />
-                    <circle cx="8.5" cy="7.5" r="1" />
-                    <circle cx="6.5" cy="12.5" r="1" />
-                    <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.93 0 1.65-.75 1.65-1.69 0-.44-.18-.84-.44-1.13-.29-.29-.44-.65-.44-1.13a1.64 1.64 0 0 1 1.67-1.67h2c3.05 0 5.55-2.5 5.55-5.55C21.97 6.01 17.46 2 12 2z" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Brand Designing</b>
-                  <small>Logo · Identity · Story</small>
-                </span>
-              </a>
-              <a className="hc dark" href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                    <path d="M14 2v6h6M9 15l2 2 4-4" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Audit Reports</b>
-                  <small>Digital · SEO · Market</small>
-                </span>
-              </a>
-              <a className="hc " href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <rect x="2" y="2" width="20" height="20" rx="5" />
-                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Social Media Marketing</b>
-                  <small>Reels · Content · Paid</small>
-                </span>
-              </a>
-              <a className="hc red" href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                    <circle cx="12" cy="10" r="3" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Outdoor Marketing</b>
-                  <small>Hoardings · Signage · OOH</small>
-                </span>
-              </a>
-              <a className="hc dark" href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M12 8V4H8" />
-                    <rect x="4" y="8" width="16" height="12" rx="2" />
-                    <path d="M2 14h2M20 14h2M15 13v2M9 13v2" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Website Development &amp; CRM</b>
-                  <small>Sites · CRM · Integrations</small>
-                </span>
-              </a>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/kairos.png" alt="Kairos International School" loading="lazy" />
+                <b>Kairos International School</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/akshara-vaagdevi.png" alt="Akshara Vaagdevi" loading="lazy" />
+                <b>Akshara Vaagdevi</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/udipis-upahar.png" alt="Udipi's Upahar" loading="lazy" />
+                <b>Udipi's Upahar</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/ms-kitchens.png" alt="MS Kitchens" loading="lazy" />
+                <b>MS Kitchens</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/quikhire.png" alt="QuikHire" loading="lazy" />
+                <b>QuikHire</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/manhattan.png" alt="Manhattan" loading="lazy" />
+                <b>Manhattan</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/kairos.png" alt="Kairos International School" loading="lazy" />
+                <b>Kairos International School</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/akshara-vaagdevi.png" alt="Akshara Vaagdevi" loading="lazy" />
+                <b>Akshara Vaagdevi</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/udipis-upahar.png" alt="Udipi's Upahar" loading="lazy" />
+                <b>Udipi's Upahar</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/ms-kitchens.png" alt="MS Kitchens" loading="lazy" />
+                <b>MS Kitchens</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/quikhire.png" alt="QuikHire" loading="lazy" />
+                <b>QuikHire</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/manhattan.png" alt="Manhattan" loading="lazy" />
+                <b>Manhattan</b>
+              </span>
             </div>
           </div>
           <div className="cv-row rev">
             <div className="cv-track">
-              <a className="hc " href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <circle cx="11" cy="11" r="8" />
-                    <path d="m21 21-4.3-4.3" />
-                  </svg>
-                </span>
-                <span>
-                  <b>SEO &amp; AI Search</b>
-                  <small>Rank on Google &amp; AI</small>
-                </span>
-              </a>
-              <a className="hc red" href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
-                    <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" />
-                  </svg>
-                </span>
-                <span>
-                  <b>WhatsApp Marketing</b>
-                  <small>Bulk · API · Bots</small>
-                </span>
-              </a>
-              <a className="hc " href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="m16 18 6-6-6-6M8 6l-6 6 6 6" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Websites &amp; CRM</b>
-                  <small>Fast · SEO-ready</small>
-                </span>
-              </a>
-              <a className="hc dark" href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2" />
-                    <path d="M18 14h-8M15 18h-5M10 6h8v4h-8z" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Media PR</b>
-                  <small>Press · Investors</small>
-                </span>
-              </a>
-              <a className="hc " href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="m22 7-8.5 8.5-5-5L2 17" />
-                    <path d="M16 7h6v6" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Performance Ads</b>
-                  <small>Leads, not likes</small>
-                </span>
-              </a>
-              <a className="hc red" href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="m12 2 10 5-10 5L2 7z" />
-                    <path d="m2 17 10 5 10-5M2 12l10 5 10-5" />
-                  </svg>
-                </span>
-                <span>
-                  <b>IT Staffing</b>
-                  <small>Tech teams on demand</small>
-                </span>
-              </a>
-              <a className="hc " href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <circle cx="11" cy="11" r="8" />
-                    <path d="m21 21-4.3-4.3" />
-                  </svg>
-                </span>
-                <span>
-                  <b>SEO &amp; AI Search</b>
-                  <small>Rank on Google &amp; AI</small>
-                </span>
-              </a>
-              <a className="hc red" href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
-                    <path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1" />
-                  </svg>
-                </span>
-                <span>
-                  <b>WhatsApp Marketing</b>
-                  <small>Bulk · API · Bots</small>
-                </span>
-              </a>
-              <a className="hc " href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="m16 18 6-6-6-6M8 6l-6 6 6 6" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Websites &amp; CRM</b>
-                  <small>Fast · SEO-ready</small>
-                </span>
-              </a>
-              <a className="hc dark" href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2" />
-                    <path d="M18 14h-8M15 18h-5M10 6h8v4h-8z" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Media PR</b>
-                  <small>Press · Investors</small>
-                </span>
-              </a>
-              <a className="hc " href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="m22 7-8.5 8.5-5-5L2 17" />
-                    <path d="M16 7h6v6" />
-                  </svg>
-                </span>
-                <span>
-                  <b>Performance Ads</b>
-                  <small>Leads, not likes</small>
-                </span>
-              </a>
-              <a className="hc red" href="/services">
-                <span className="hc-ico">
-                  <svg
-                    className="i"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
-                  >
-                    <path d="m12 2 10 5-10 5L2 7z" />
-                    <path d="m2 17 10 5 10-5M2 12l10 5 10-5" />
-                  </svg>
-                </span>
-                <span>
-                  <b>IT Staffing</b>
-                  <small>Tech teams on demand</small>
-                </span>
-              </a>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/dr-mamatha-clinic.png" alt="Dr. Mamatha Clinic" loading="lazy" />
+                <b>Dr. Mamatha Clinic</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/tmr.png" alt="TMR" loading="lazy" />
+                <b>TMR</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/nirvano-physicians.png" alt="Nirvano Physicians" loading="lazy" />
+                <b>Nirvano Physicians</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/omega-hospitals.png" alt="Omega Hospitals" loading="lazy" />
+                <b>Omega Hospitals</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/rgr-siddhanthi.png" alt="R.G.R. Siddhanthi" loading="lazy" />
+                <b>R.G.R. Siddhanthi</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/dr-mamatha-clinic.png" alt="Dr. Mamatha Clinic" loading="lazy" />
+                <b>Dr. Mamatha Clinic</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/tmr.png" alt="TMR" loading="lazy" />
+                <b>TMR</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/nirvano-physicians.png" alt="Nirvano Physicians" loading="lazy" />
+                <b>Nirvano Physicians</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/omega-hospitals.png" alt="Omega Hospitals" loading="lazy" />
+                <b>Omega Hospitals</b>
+              </span>
+              <span className="lg-tile">
+                <img src="/assets/img/clients/rgr-siddhanthi.png" alt="R.G.R. Siddhanthi" loading="lazy" />
+                <b>R.G.R. Siddhanthi</b>
+              </span>
             </div>
           </div>
         </div>
@@ -1849,109 +1422,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="sec alt" id="process">
-        <div className="container proc">
-          <div className="proc-media">
-            <div className="pm-frame">
-              <img
-                className="pm on"
-                data-step="1"
-                src={'https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=75&auto=format&fit=crop'}
-                alt=""
-                loading="lazy"
-              />
-              <img
-                className="pm"
-                data-step="2"
-                src={'https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1200&q=75&auto=format&fit=crop'}
-                alt=""
-                loading="lazy"
-              />
-              <img
-                className="pm"
-                data-step="3"
-                src={'https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=75&auto=format&fit=crop'}
-                alt=""
-                loading="lazy"
-              />
-              <img
-                className="pm"
-                data-step="4"
-                src={'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=75&auto=format&fit=crop'}
-                alt=""
-                loading="lazy"
-              />
-              <img
-                className="pm"
-                data-step="5"
-                src={'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1200&q=75&auto=format&fit=crop'}
-                alt=""
-                loading="lazy"
-              />
-              <div className="pm-shade"></div>
-              <div className="pm-badge">
-                <span>Step</span>
-                <b id="procNum">01</b>
-                <small>of 05</small>
-              </div>
-              <div className="pm-ring">
-                <svg viewBox="0 0 36 36">
-                  <circle cx="18" cy="18" r="15.9" />
-                  <circle className="v" id="procRing" cx="18" cy="18" r="15.9" />
-                </svg>
-              </div>
-            </div>
-          </div>
-          <div>
-            <div className="sec-head left" data-reveal>
-              <span className="kicker">
-                <em>05</em> How it works
-              </span>
-              <h2>
-                Stack growth, <span className="hl">block by block.</span>
-              </h2>
-            </div>
-            <div className="steps">
-              <div className="step" data-step="1">
-                <span className="st-n">01</span>
-                <div>
-                  <h3>Free business audit</h3>
-                  <p>We review your digital presence, SEO, social, reputation and sales funnel — at no cost.</p>
-                </div>
-              </div>
-              <div className="step" data-step="2">
-                <span className="st-n">02</span>
-                <div>
-                  <h3>Tailor-made growth plan</h3>
-                  <p>Clear goals, priorities, budgets and channels designed around your business.</p>
-                </div>
-              </div>
-              <div className="step" data-step="3">
-                <span className="st-n">03</span>
-                <div>
-                  <h3>Execute with one team</h3>
-                  <p>Strategy, creative, media and tech specialists deliver the agreed scope.</p>
-                </div>
-              </div>
-              <div className="step" data-step="4">
-                <span className="st-n">04</span>
-                <div>
-                  <h3>Monitor &amp; report</h3>
-                  <p>Transparent reporting against agreed measures — wins and lessons alike.</p>
-                </div>
-              </div>
-              <div className="step" data-step="5">
-                <span className="st-n">05</span>
-                <div>
-                  <h3>Scale &amp; grow</h3>
-                  <p>Double down on what works and keep your growth compounding.</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <section className="sec" id="clients">
         <div className="container">
           <div className="sec-head" data-reveal>
@@ -2047,9 +1517,9 @@ export default function Home() {
                 />
                 <div className="tst-ov">
                   <b>
-                    <span data-count="80">0</span>+
+                    <span data-count="500">0</span>+
                   </b>
-                  <small>Active clients across India, USA, UAE &amp; Singapore</small>
+                  <small>Clients across India, USA, UAE &amp; Singapore</small>
                 </div>
               </div>
               <div className="tst-stats">

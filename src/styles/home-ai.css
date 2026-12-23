@@ -865,3 +865,33 @@
  .tgrid.three{grid-auto-rows:300px}
  .lead3{min-height:340px}
 }
+
+/* ==========================================================
+   v7 — Home: tighter spacing, client logo band, compact "What we do"
+   ========================================================== */
+.pg-index .sec{padding:72px 0}
+.pg-index .sec-head{margin-bottom:40px}
+.pg-index .h3-hero{min-height:auto;padding-bottom:40px}
+.pg-index .h3-proof{margin-top:28px;padding-top:20px}
+.pg-index .conveyor{padding:26px 0 44px}
+.pg-index #cta{padding-top:0!important}
+.pg-index .ba-note{margin-top:14px}
+
+/* Client logos (moving) */
+.lg-tile{display:flex;align-items:center;justify-content:center;flex:none;width:210px;height:96px;padding:16px 24px;border-radius:20px;background:#fff;border:1px solid var(--line);box-shadow:0 14px 30px -18px rgba(18,18,30,.3);transition:transform .45s var(--ease),box-shadow .45s,border-color .3s}
+.lg-tile:hover{transform:translateY(-8px) scale(1.05);border-color:rgba(227,30,36,.35);box-shadow:0 30px 50px -20px rgba(227,30,36,.4)}
+.lg-tile img{max-width:100%;max-height:58px;object-fit:contain;filter:grayscale(1);opacity:.8;transition:filter .4s,opacity .4s}
+.lg-tile:hover img{filter:none;opacity:1}
+.lg-tile b{display:none;font-family:var(--serif);font-weight:650;font-size:1.02rem;line-height:1.2;text-align:center;color:var(--ink-2);letter-spacing:-.02em}
+.lg-tile.noimg img{display:none}
+.lg-tile.noimg b{display:block}
+.cv-row:nth-child(even) .lg-tile:nth-child(3n+1){border-color:rgba(227,30,36,.25)}
+
+/* "What we do": no empty space above / below the cards */
+.hs-sticky{height:auto;top:88px;padding:36px 0 44px;gap:30px;justify-content:flex-start}
+@media (max-width:980px){.hs-sticky{top:0;padding:56px 0}}
+@media (max-width:640px){.lg-tile{width:160px;height:78px;padding:12px 16px}.lg-tile img{max-height:46px}.pg-index .sec{padding:56px 0}}
+
+.pg-index .hs{background:transparent}
+.pg-index .hs-sticky{background:var(--ink)}
+@media (max-width:980px){.pg-index .hs{background:var(--ink)}}

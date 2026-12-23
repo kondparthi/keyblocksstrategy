@@ -246,7 +246,7 @@ export default function initWebGL() {
           const plain = mat(bg);
           const front = label ? mat(bg, faceTex(label, bg, fg)) : plain;
           // material order: +x, -x, +y, -y, +z, -z
-          const m = new THREE.Mesh(geo, [plain, plain, plain, plain, front, plain]);
+          const m = new THREE.Mesh(geo, [front, front, front, front, front, front]);
           const base = new THREE.Vector3((x - CX) * S, (y - CY) * S, (z - CZ) * S);
           m.position.copy(base).add(new THREE.Vector3(0, 9, 0));
           m.userData = { base, i, lift: 0, phase: Math.random() * 6.28 };

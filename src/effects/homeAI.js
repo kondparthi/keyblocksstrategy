@@ -41,8 +41,8 @@ export default function initHomeAI() {
       const label = c.dataset.label || '',
         icon = c.dataset.icon;
       const front = icon ? svg(icon) : label;
-      const side = icon ? svg(icon) : '';
-      c.innerHTML = `<div class="ci"><div class="f fr">${front}</div><div class="f bk">${side}</div><div class="f rt">${side}</div><div class="f lt">${side}</div><div class="f tp"></div><div class="f bt"></div></div>`;
+      const side = front; // same text / icon on every face
+      c.innerHTML = `<div class="ci"><div class="f fr">${front}</div><div class="f bk">${side}</div><div class="f rt">${side}</div><div class="f lt">${side}</div><div class="f tp">${side}</div><div class="f bt">${side}</div></div>`;
     });
 
     /* ---------- Draw loop helper (pauses off-screen) ---------- */
@@ -54,7 +54,7 @@ export default function initHomeAI() {
         if (vis && !raf) raf = requestAnimationFrame(tick);
       }).observe(el);
       function tick(t) {
-      if (!life.alive) return;
+        if (!life.alive) return;
         raf = 0;
         if (!vis) return;
         draw(t);
@@ -327,15 +327,17 @@ export default function initHomeAI() {
           hs.style.height = '';
           return;
         }
-        hs.style.height = track.scrollWidth - innerWidth + innerHeight + 'px';
+        hs.style.height = track.scrollWidth - innerWidth + $('.hs-sticky', hs).offsetHeight + 'px';
       };
       size();
       addEventListener('resize', size);
       addEventListener('load', size);
       const onS = () => {
         if (innerWidth <= 980) return;
-        const max = hs.offsetHeight - innerHeight,
-          p = Math.min(1, Math.max(0, (scrollY - hs.offsetTop) / max));
+        const stick = $('.hs-sticky', hs),
+          top = parseFloat(getComputedStyle(stick).top) || 0;
+        const max = hs.offsetHeight - stick.offsetHeight,
+          p = Math.min(1, Math.max(0, (scrollY + top - hs.offsetTop) / max));
         const shift = (track.scrollWidth - innerWidth) * p;
         track.style.transform = `translateX(${-shift}px)`;
         if (hsBar) hsBar.style.width = p * 100 + '%';
@@ -809,6 +811,13 @@ export default function initHomeAI() {
       openHash();
       addEventListener('hashchange', openHash);
     }
+
+    /* Client logos: show the client's name until its logo file is added */
+    $$('.lg-tile img').forEach((img) => {
+      const miss = () => img.closest('.lg-tile').classList.add('noimg');
+      if (img.complete && !img.naturalWidth) miss();
+      img.addEventListener('error', miss);
+    });
 
     /* =========================================================
      Section rail
