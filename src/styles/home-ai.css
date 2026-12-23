@@ -960,3 +960,9 @@ button.lead3:focus-visible{outline:3px solid var(--red);outline-offset:4px}
   .bio-card.has-ph .modal-close{background:#fff;z-index:3}
   .lead3{min-height:440px}
 }
+
+/* ---------- v10: bio emphasis ---------- */
+.bio-card p strong{color:var(--ink);font-weight:700}
+.bio-quote{font-family:var(--serif);font-style:normal;font-weight:700;font-size:1.18rem;line-height:1.45;letter-spacing:-.01em;color:var(--ink)}
+.bio-quote cite{font-weight:500}
+.bio-stats{margin-bottom:0;border-bottom:0;padding-bottom:4px}

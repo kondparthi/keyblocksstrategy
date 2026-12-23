@@ -7,25 +7,25 @@ const TEAM = [
     name: "Ravitheja Mungara",
     ini: "RM",
     photo: "/assets/img/team/ravitheja-mungara.webp",
-    short: "Founder & CEO",
-    role: "Founder & CEO",
+    short: "Co-Founder & CEO",
+    role: "Co-Founder & CEO",
     g: "linear-gradient(150deg,#ff3a40,#7a0a10)",
     teaser:
       "20+ years in technology, media and telecom — from frontline operator to growth architect.",
     headline: "From frontline operator to growth architect",
     bio: [
-      "Ravitheja Mungara didn't start at the top; he built his way there. Across 20+ years in technology, media and telecom, he earned his stripes in high-stakes execution: optimising mobile platforms for 390M+ users at Versé Innovation, driving media strategy at NDTV Convergence, and scaling regional telecom solutions across India.",
+      "Ravitheja Mungara didn't start at the top; he built his way there. Across **20+ years** in technology, media and telecom, he earned his stripes in high-stakes execution: optimising mobile platforms for **390M+** users at Versé Innovation, driving media strategy at **NDTV** Convergence, and scaling regional telecom solutions across India.",
       "He faced the reality of modern business head-on: fragmented operations, disconnected data, and products that failed to bridge strategy and real-world revenue. That hands-on discipline became the foundation of Keyblocks.",
       "Whether mentoring early-stage founders or engineering complex transformations for global brands, his mission stays the same: turning complex business challenges into clear, high-yield growth engines.",
     ],
     quote: {
       text: "Every engagement must be built on clear vision, flawless execution and scalable long-term value.",
-      by: "Ravitheja Mungara, on how Keyblocks works",
+      by: "Ravitheja Mungara.",
     },
     stats: [
       {
         label: "Role",
-        value: "Founder & CEO",
+        value: "Co-Founder & CEO",
         note: "Keyblocks Strategy Consulting Services",
       },
       {
@@ -40,16 +40,9 @@ const TEAM = [
       },
       {
         label: "Mentorship",
-        value: "100+ founders",
+        value: "30+ founders",
         note: "Early-stage founders and tech startups",
       },
-    ],
-    tagsLabel: "Signature strengths",
-    tags: [
-      "Cross-Industry Leadership",
-      "Venture Scaling Mentorship",
-      "Go-To-Market (GTM) Acceleration",
-      "Full-Funnel Digital Strategy",
     ],
   },
   {
@@ -69,6 +62,12 @@ const TEAM = [
     tags: ["IBM", "Microsoft", "Oracle", "Vaishnav Media", "Celeb Media"],
   },
 ];
+
+// Renders **text** as bold inside a bio paragraph
+const rich = (t) =>
+  t
+    .split("**")
+    .map((part, i) => (i % 2 ? <strong key={i}>{part}</strong> : part));
 
 export default function About() {
   const [bio, setBio] = useState(null);
@@ -1325,7 +1324,7 @@ export default function About() {
                 </div>
               </div>
               {bio.bio.map((para) => (
-                <p key={para.slice(0, 24)}>{para}</p>
+                <p key={para.slice(0, 24)}>{rich(para)}</p>
               ))}
               {bio.quote && (
                 <blockquote className="bio-quote">
@@ -1343,12 +1342,16 @@ export default function About() {
                   ))}
                 </div>
               )}
-              <small className="bio-tags-label">{bio.tagsLabel}</small>
-              <div className="bio-tags">
-                {bio.tags.map((t) => (
-                  <span key={t}>{t}</span>
-                ))}
-              </div>
+              {bio.tags && (
+                <>
+                  <small className="bio-tags-label">{bio.tagsLabel}</small>
+                  <div className="bio-tags">
+                    {bio.tags.map((t) => (
+                      <span key={t}>{t}</span>
+                    ))}
+                  </div>
+                </>
+              )}
             </div>
           </div>
         )}
